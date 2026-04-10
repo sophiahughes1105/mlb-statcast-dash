@@ -11,7 +11,7 @@ Want to:
 import pandas as pd
 
 # file path
-FILE_PATH = 'statcast_data_2years.csv'
+FILE_PATH = 'https://drive.google.com/uc?id=1WSHxfjyW37tIxUpetox-pTPKxsSHWC5v'
 
 # columns of interest for us
 GAME_DATE_COL = 'game_date'
